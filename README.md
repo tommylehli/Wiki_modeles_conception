@@ -2,7 +2,7 @@
 Le dépôt des modèles de conceptions : Décorateur et Objet Composite.
 
 # Évaluation du travail en groupe
-## Réponse de Tommy
+## Réponse de LI Tommy 
 <img width="576" height="440" alt="Etoile-tommy" src="https://github.com/user-attachments/assets/7f3aecb2-57c5-41ee-8e50-d2b446aff3b9" />
 
 ### Déterminez deux points qui ont bien fonctionné pour le travail en groupe
@@ -23,7 +23,7 @@ Le dépôt des modèles de conceptions : Décorateur et Objet Composite.
   <li> Mieux gérer le temps pour avoir l'opportunité d'approfondir et de comprendre le fonctionnement, les parties et le texte des autres.</li>
 </ol>
 
-## Réponse de Anna
+## Réponse de BOIN Anna
 <img width="813" height="600" alt="image" src="https://github.com/user-attachments/assets/f995c1a4-e7bb-4e46-992d-955c836f483e" />
 
 ### Déterminez deux points qui ont bien fonctionné pour le travail en groupe 
@@ -42,4 +42,25 @@ Le dépôt des modèles de conceptions : Décorateur et Objet Composite.
 <ol>
   <li>Mieux gérer le temps et la répartition de chaque tâche</li>
   <li>Mieux comprendre les rôles attribués pour réussir à les incarner correctement.</li>
+</ol>
+
+## Réponse de BULUT Melissa
+<img width="1446" height="992" alt="2" src="https://github.com/user-attachments/assets/50b06a61-157b-4d84-9cec-211dda332520" />
+
+### Déterminez deux points qui ont bien fonctionné pour le travail en groupe 
+<ol>
+  <li>Une très bonne entraide au sein du groupe et excellente communication. </li>
+  <li>Répartition des parties rapidement et de manière fluide.</li>
+</ol>
+  
+### Déterminez deux points qui ont mal fonctionné pour le travail en groupe
+<ol>
+  <li>Les rôles attribués ont été mal utilisés, par manque de compréhension notamment.</li>
+  <li>Manque de temps ce qui a résulté à ne pas pouvoir revoir le travail des autres.</li>
+</ol>
+  
+### Si c’était à refaire, que proposeriez-vous pour que cela aille mieux ?
+<ol>
+  <li>Meilleur gestion de temps. </li>
+  <li>Reprendre bien les rôles et leur attributions</li>
 </ol>
